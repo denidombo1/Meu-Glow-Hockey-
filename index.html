@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nexa Digital: guias práticos sobre tecnologia, internet, ferramentas digitais e aprendizagem.">
+  <meta name="theme-color" content="#101827">
+  <title>Nexa Digital — Tecnologia explicada de forma prática</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Nexa Digital - início"><span class="brand-mark">N</span><span>Nexa<span class="brand-light">Digital</span></span></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="active" href="index.html">Início</a>
+        <a href="#artigos">Artigos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> APRENDA. EXPLORE. EVOLUA.</span>
+          <h1>A tecnologia fica mais simples quando <em>é bem explicada.</em></h1>
+          <p>Guias claros e ideias úteis para aproveitar melhor a internet, as ferramentas digitais e o mundo da tecnologia — um passo de cada vez.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#artigos">Explorar artigos <span>↗</span></a><a class="text-link" href="sobre.html">Conhecer o projeto →</a></div>
+          <div class="hero-note"><span class="note-icon">✦</span> Conteúdo prático, direto e pensado para aprender.</div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustração abstrata de tecnologia digital">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="visual-core"><span class="core-symbol">N</span><span class="core-caption">IDEIAS<br>DIGITAIS</span></div>
+          <div class="float-card card-top"><span class="float-icon">⌘</span><span><b>Aprender</b><small>novas competências</small></span></div>
+          <div class="float-card card-bottom"><span class="float-icon green">↗</span><span><b>Construir</b><small>um futuro digital</small></span></div>
+          <span class="visual-star star-a">✳</span><span class="visual-star star-b">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div class="container trust-inner"><span>CONTEÚDO PARA O DIA A DIA DIGITAL</span><span>TECNOLOGIA</span><i></i><span>APRENDIZAGEM</span><i></i><span>FERRAMENTAS</span></div></section>
+
+    <section class="section articles-section" id="artigos">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">DO BLOG</span><h2>Ideias para colocar em prática.</h2><p>Comece por um tema e descubra algo novo.</p></div><a class="text-link" href="#lista-artigos">Ver todos os artigos →</a></div>
+        <div class="filter-row">
+          <div class="filters" role="group" aria-label="Filtrar artigos">
+            <button class="filter-chip active" data-filter="Todos">Todos</button>
+            <button class="filter-chip" data-filter="Internet">Internet</button>
+            <button class="filter-chip" data-filter="Produtividade">Produtividade</button>
+            <button class="filter-chip" data-filter="Programação">Programação</button>
+          </div>
+          <label class="search-box"><span>⌕</span><input id="article-search" type="search" placeholder="Pesquisar artigos..." aria-label="Pesquisar artigos"></label>
+        </div>
+        <div class="article-grid" id="lista-artigos">
+          <article class="article-card" data-category="Internet" data-search="segurança internet contas palavras passe autenticação">
+            <a class="article-art art-blue" href="artigos/seguranca-na-internet.html"><span class="art-label">GUIA ESSENCIAL</span><span class="art-graphic shield">◇</span><span class="art-number">01 / PROTEGER</span></a>
+            <div class="article-meta"><span>Internet</span><span>·</span><span>8 min de leitura</span></div>
+            <h3><a href="artigos/seguranca-na-internet.html">Segurança na internet: hábitos simples para proteger as suas contas</a></h3>
+            <p>Aprenda a reconhecer riscos e a criar uma rotina digital mais segura, sem complicações.</p>
+            <a class="read-link" href="artigos/seguranca-na-internet.html">Ler artigo <span>↗</span></a>
+          </article>
+          <article class="article-card" data-category="Produtividade" data-search="organização digital produtividade ficheiros pastas tarefas">
+            <a class="article-art art-purple" href="artigos/organizacao-digital.html"><span class="art-label">VIDA DIGITAL</span><span class="art-graphic windows">▦</span><span class="art-number">02 / ORGANIZAR</span></a>
+            <div class="article-meta"><span>Produtividade</span><span>·</span><span>7 min de leitura</span></div>
+            <h3><a href="artigos/organizacao-digital.html">Organização digital: como reduzir a confusão no telemóvel e computador</a></h3>
+            <p>Um método simples para organizar ficheiros, tarefas e informações importantes.</p>
+            <a class="read-link" href="artigos/organizacao-digital.html">Ler artigo <span>↗</span></a>
+          </article>
+          <article class="article-card" data-category="Programação" data-search="programação começar aprender lógica código projetos">
+            <a class="article-art art-green" href="artigos/comecar-na-programacao.html"><span class="art-label">PRIMEIROS PASSOS</span><span class="art-graphic code">&lt;/&gt;</span><span class="art-number">03 / CRIAR</span></a>
+            <div class="article-meta"><span>Programação</span><span>·</span><span>9 min de leitura</span></div>
+            <h3><a href="artigos/comecar-na-programacao.html">Como começar a aprender programação e criar o primeiro projeto</a></h3>
+            <p>Descubra como estudar com consistência, praticar lógica e transformar ideias em projetos.</p>
+            <a class="read-link" href="artigos/comecar-na-programacao.html">Ler artigo <span>↗</span></a>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>Nenhum artigo encontrado. Experimente outra pesquisa.</p>
+      </div>
+    </section>
+
+    <section class="newsletter-band"><div class="container newsletter-inner"><div><span class="eyebrow">APRENDER CONTINUAMENTE</span><h2>Pequenos passos. Mais conhecimento.</h2><p>Volte regularmente para acompanhar novos guias e conteúdos práticos.</p></div><a class="button button-light" href="contacto.html">Fale connosco <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>Nexa<span class="brand-light">Digital</span></span></a><p>Conhecimento digital explicado com clareza. Ideias úteis para aprender, criar e evoluir.</p></div><div class="footer-links"><b>Explorar</b><a href="index.html#artigos">Artigos</a><a href="sobre.html">Sobre nós</a><a href="contacto.html">Contacto</a></div><div class="footer-links"><b>Informações</b><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos de Utilização</a><a href="cookies.html">Política de Cookies</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Nexa Digital. Todos os direitos reservados.</span><span>Feito para aprender e partilhar.</span></div></footer>
+</body>
+</html>
